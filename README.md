@@ -1,1 +1,18 @@
-# nscbai-2027
+# NSCBAI-2027 website
+
+National Seminar on Computational Biology and Artificial Intelligence, Department of Zoology, Government College Kottayam, 14-16 January 2027.
+
+- `index.html`: main page
+- `talks.html`: invited talks and speaker profiles
+- `assets/`: styles, font, images and the logo film
+
+## Publish with GitHub Pages
+
+1. On github.com, create a new **public** repository, for example `nscbai-2027`.
+2. Choose **Add file > Upload files**. Drag in everything inside this folder, including the `assets` folder, and commit.
+3. Open **Settings > Pages**. Under **Build and deployment**, choose **Deploy from a branch**, then branch `main` and folder `/ (root)`, and save.
+4. After a minute or two the site is live at `https://YOUR-USERNAME.github.io/nscbai-2027/`.
+
+To change any text, open `index.html` or `talks.html` on GitHub, click the pencil icon, edit and commit.
+
+The Archivo font is used under the SIL Open Font License (`assets/fonts/OFL.txt`).
